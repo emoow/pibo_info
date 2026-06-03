@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Pibo turns everyday HealthKit signals into a small digital companion whose mood, energy, vitality, and lifespan are shaped by how you move, sleep, and recover.">
+    <title>Pibo - Life is Vibe</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Pibo home">
+        <span class="brand-mark">P</span>
+        <span>Pibo</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#demo">Demo</a>
+      </nav>
+      <a class="header-action" href="#join">Join waitlist</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Life is Vibe</p>
+          <h1>Pibo is a health Tamagotchi fed by your real life.</h1>
+          <p class="hero-lede">
+            Steps, sleep, HRV, workouts, and recovery become a tiny pet with visible energy, mood,
+            vitality, memories, and a lifespan that changes with your daily rhythm.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#demo">See product</a>
+            <a class="button secondary" href="#how">Explore mechanics</a>
+          </div>
+          <dl class="hero-stats" aria-label="Product highlights">
+            <div>
+              <dt>3</dt>
+              <dd>health-fed stats</dd>
+            </div>
+            <div>
+              <dt>0</dt>
+              <dd>fixed lifespan caps</dd>
+            </div>
+            <div>
+              <dt>4</dt>
+              <dd>pet species in the hatch pool</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="phone-stage" aria-label="Pibo app preview">
+          <div class="phone">
+            <div class="phone-top">
+              <span>BEAN</span>
+              <span>D07</span>
+            </div>
+            <div class="lcd">
+              <div class="lcd-grid" aria-hidden="true"></div>
+              <img id="heroPet" class="pet-sprite" src="assets/sprites/blob_run/frame_00.png" alt="Animated pixel pet">
+              <span class="stage-chip left">EXCITED</span>
+              <span class="stage-chip right">LIVE</span>
+            </div>
+            <div class="stat-stack">
+              <div class="stat-row">
+                <span>Vitality</span>
+                <div class="meter"><span style="--value: 88%"></span></div>
+                <strong>88</strong>
+              </div>
+              <div class="stat-row">
+                <span>Energy</span>
+                <div class="meter energy"><span style="--value: 74%"></span></div>
+                <strong>74</strong>
+              </div>
+              <div class="stat-row">
+                <span>Mood</span>
+                <div class="meter mood"><span style="--value: 82%"></span></div>
+                <strong>82</strong>
+              </div>
+            </div>
+            <div class="task-row">
+              <span class="task-done">Done</span>
+              <p>Walked 1,240 steps after lunch</p>
+            </div>
+            <div class="tabbar">
+              <span class="active">Home</span>
+              <span>Catalog</span>
+              <span>Together</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="section mechanics">
+        <div class="section-heading">
+          <p class="eyebrow">Health data, made emotional</p>
+          <h2>Your body becomes the care loop.</h2>
+          <p>
+            Pibo maps HealthKit signals directly into three understandable stats. No calorie shame,
+            no complicated nutrition layer, just a companion that reflects what already happened today.
+          </p>
+        </div>
+        <div class="mechanic-grid">
+          <article class="mechanic">
+            <span class="metric-tag">Move</span>
+            <h3>Vitality</h3>
+            <p>Steps, exercise minutes, active energy, and standing time keep Pibo lively.</p>
+            <strong>1,000 steps +4</strong>
+          </article>
+          <article class="mechanic">
+            <span class="metric-tag blue">Sleep</span>
+            <h3>Energy</h3>
+            <p>Total sleep, deep sleep, and REM help the pet recover without nagging you.</p>
+            <strong>1 hour sleep +6</strong>
+          </article>
+          <article class="mechanic">
+            <span class="metric-tag green">Recover</span>
+            <h3>Mood</h3>
+            <p>HRV, heart-rate stability, stress peaks, meditation, and breathing shape mood.</p>
+            <strong>5 min meditation +15</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section lifecycle">
+        <div class="lifecycle-copy">
+          <p class="eyebrow">Dynamic lifespan</p>
+          <h2>No fixed 21-day countdown.</h2>
+          <p>
+            Pibo only shows how many days it has stayed with you. Neglect, stress streaks, zero-move
+            runs, or empty stats can end a life; balanced care earns more time and better memories.
+          </p>
+        </div>
+        <div class="timeline" aria-label="Lifecycle examples">
+          <div>
+            <span>Egg</span>
+            <p>New companions hatch after the previous journey ends.</p>
+          </div>
+          <div>
+            <span>Daily care</span>
+            <p>Suggestions can be completed, skipped, or auto-ticked from HealthKit.</p>
+          </div>
+          <div>
+            <span>Catalog</span>
+            <p>Every pet leaves a trajectory, key moments, and a memorial waveform.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section feature-band">
+        <div class="section-heading">
+          <p class="eyebrow">Product surfaces</p>
+          <h2>A companion, a history, and a social loop.</h2>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <h3>Home</h3>
+            <p>Pixel pet stage, three health bars, light interactions, and today cards.</p>
+          </article>
+          <article>
+            <h3>Catalog</h3>
+            <p>Living and departed pets share one shelf with life trajectories and share cards.</p>
+          </article>
+          <article>
+            <h3>Together</h3>
+            <p>Pair with a friend, raise pets side by side, and discover community moments.</p>
+          </article>
+          <article>
+            <h3>Watch passive</h3>
+            <p>No custom watch app required. Apple Watch writes to HealthKit; iPhone reads it.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="demo" class="section demo">
+        <div class="demo-copy">
+          <p class="eyebrow">Sprite system</p>
+          <h2>Small pixels, clear state.</h2>
+          <p>
+            The website uses real Pibo sprite materials from the product folder. Toggle states to
+            see how the pet shifts between active, resting, and hatching moments.
+          </p>
+          <div class="state-controls" role="group" aria-label="Pet state preview">
+            <button class="state-button active" type="button" data-state="run">Run</button>
+            <button class="state-button" type="button" data-state="sleep">Sleep</button>
+            <button class="state-button" type="button" data-state="hatch">Hatch</button>
+          </div>
+        </div>
+        <div class="demo-panel">
+          <div class="sprite-window">
+            <img id="demoPet" class="pet-sprite large" src="assets/sprites/blob_run/frame_00.png" alt="Pixel pet state preview">
+          </div>
+          <img class="pet-strip" src="assets/brand/pixel-pets.png" alt="Pibo pixel pet reference sheet">
+        </div>
+      </section>
+
+      <section id="join" class="section join">
+        <p class="eyebrow">Built for an iOS-first hackathon MVP</p>
+        <h2>Make wearable data feel alive.</h2>
+        <p>
+          Pibo turns ordinary health signals into a reason to come back tomorrow: not a dashboard,
+          not a lecture, just a tiny companion with memory.
+        </p>
+        <a class="button primary" href="https://github.com/emoow/pibo_info">View repository</a>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
