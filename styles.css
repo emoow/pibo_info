@@ -61,7 +61,10 @@ img {
 .stat-row,
 .task-row,
 .tabbar,
-.state-controls {
+.state-controls,
+.friends-tabs,
+.invite-actions,
+.friend-actions {
   display: flex;
   align-items: center;
 }
@@ -467,6 +470,236 @@ h3 {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
+.friends {
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(360px, 1.22fr);
+  gap: clamp(32px, 6vw, 82px);
+  align-items: start;
+  background: #f1ead9;
+  border-block: 2px solid rgba(23, 23, 21, 0.12);
+}
+
+.friends-copy p {
+  color: var(--muted);
+  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+  line-height: 1.65;
+}
+
+.friend-feature-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.friend-feature-list div {
+  padding: 16px;
+  background: #fffdf6;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 5px 5px 0 var(--line);
+}
+
+.friend-feature-list strong,
+.friend-feature-list span {
+  display: block;
+}
+
+.friend-feature-list span {
+  margin-top: 6px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.friends-app {
+  padding: 18px;
+  background: #fffdf6;
+  border: 3px solid var(--line);
+  border-radius: 22px;
+  box-shadow: 12px 12px 0 var(--line), var(--shadow);
+}
+
+.friends-tabs {
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.friend-tab,
+.pair-card button,
+.invite-actions button,
+.friend-actions button {
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 2px solid var(--line);
+  background: #fffdf6;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.friend-tab.active {
+  background: var(--red);
+  color: #fffdf6;
+}
+
+.friend-panel {
+  display: none;
+  min-height: 430px;
+}
+
+.friend-panel.active {
+  display: grid;
+  gap: 14px;
+}
+
+.pair-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 14px;
+  align-items: center;
+  padding: 18px;
+  background: var(--lcd);
+  border: 3px solid var(--line);
+  border-radius: 8px;
+}
+
+.pair-card strong {
+  display: block;
+  margin-top: 5px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: clamp(1.7rem, 4vw, 3rem);
+  line-height: 1;
+}
+
+.mini-label {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.dual-pets {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.dual-pets div,
+.plaza-grid article,
+.feed-card {
+  padding: 16px;
+  background: #f6efdf;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+}
+
+.dual-pets div,
+.plaza-grid article {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.mini-pet,
+.avatar-pet {
+  image-rendering: pixelated;
+  filter: drop-shadow(6px 7px 0 rgba(23, 23, 21, 0.14));
+}
+
+.mini-pet {
+  width: 104px;
+  margin-bottom: 8px;
+}
+
+.dual-pets span {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 850;
+}
+
+.invite-actions,
+.friend-actions {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.invite-actions button,
+.friend-actions button {
+  flex: 1 1 132px;
+  background: #fffdf6;
+}
+
+.friend-head {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 18px;
+  align-items: center;
+  padding: 18px;
+  background: var(--lcd);
+  border: 3px solid var(--line);
+  border-radius: 8px;
+}
+
+.avatar-pet {
+  width: 110px;
+}
+
+.friend-head h3 {
+  margin: 5px 0 6px;
+}
+
+.friend-head p,
+.activity-list p,
+.plaza-grid p,
+.feed-card p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.activity-list {
+  display: grid;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.activity-list div {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 12px;
+  padding: 14px;
+  background: #fffdf6;
+}
+
+.activity-list div + div {
+  border-top: 2px solid var(--line);
+}
+
+.activity-list span,
+.rank {
+  color: var(--red);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.78rem;
+  font-weight: 950;
+}
+
+.plaza-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.plaza-grid .mini-pet {
+  width: 88px;
+}
+
+.feed-card {
+  background: #fffdf6;
+}
+
 .demo {
   display: grid;
   grid-template-columns: minmax(0, 0.78fr) minmax(340px, 1.22fr);
@@ -551,6 +784,7 @@ h3 {
 
   .hero,
   .lifecycle,
+  .friends,
   .demo {
     grid-template-columns: 1fr;
   }
@@ -562,6 +796,10 @@ h3 {
   .mechanic-grid,
   .feature-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .plaza-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -606,6 +844,12 @@ h3 {
   .timeline div {
     grid-template-columns: 1fr;
     gap: 8px;
+  }
+
+  .friend-head,
+  .activity-list div,
+  .dual-pets {
+    grid-template-columns: 1fr;
   }
 
   .sprite-window {

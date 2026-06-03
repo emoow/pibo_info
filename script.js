@@ -16,6 +16,8 @@ const spriteSets = {
 const heroPet = document.querySelector("#heroPet");
 const demoPet = document.querySelector("#demoPet");
 const stateButtons = document.querySelectorAll(".state-button");
+const friendTabs = document.querySelectorAll(".friend-tab");
+const friendPanels = document.querySelectorAll(".friend-panel");
 
 let heroIndex = 0;
 let demoIndex = 0;
@@ -41,5 +43,15 @@ stateButtons.forEach((button) => {
     demoIndex = 0;
     stateButtons.forEach((item) => item.classList.toggle("active", item === button));
     renderSprite(demoPet, spriteSets[demoState].frames, demoIndex);
+  });
+});
+
+friendTabs.forEach((button) => {
+  button.addEventListener("click", () => {
+    const nextPanel = button.dataset.panel;
+    friendTabs.forEach((item) => item.classList.toggle("active", item === button));
+    friendPanels.forEach((panel) => {
+      panel.classList.toggle("active", panel.dataset.panel === nextPanel);
+    });
   });
 });

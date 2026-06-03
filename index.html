@@ -16,6 +16,7 @@
       <nav class="nav" aria-label="Primary navigation">
         <a href="#how">How it works</a>
         <a href="#features">Features</a>
+        <a href="#friends">Friends</a>
         <a href="#demo">Demo</a>
       </nav>
       <a class="header-action" href="#join">Join waitlist</a>
@@ -170,6 +171,113 @@
             <h3>Watch passive</h3>
             <p>No custom watch app required. Apple Watch writes to HealthKit; iPhone reads it.</p>
           </article>
+        </div>
+      </section>
+
+      <section id="friends" class="section friends">
+        <div class="friends-copy">
+          <p class="eyebrow">Together tab</p>
+          <h2>The friend page is a real care surface.</h2>
+          <p>
+            Pibo's social layer is built around pairing, checking on a friend's pet, lightweight
+            encouragement, and a plaza that turns shared routines into discovery.
+          </p>
+          <div class="friend-feature-list">
+            <div>
+              <strong>Pair code invite</strong>
+              <span>Create a short code, invite a friend, and bind two pets into one shared view.</span>
+            </div>
+            <div>
+              <strong>Friend detail</strong>
+              <span>See their pet state, today streak, recent care actions, and quick nudges.</span>
+            </div>
+            <div>
+              <strong>Plaza feed</strong>
+              <span>Browse active pets, community updates, rankings, and share-card loops.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="friends-app" aria-label="Friends page preview">
+          <div class="friends-tabs" role="group" aria-label="Friends preview tabs">
+            <button class="friend-tab active" type="button" data-panel="pair">Pair</button>
+            <button class="friend-tab" type="button" data-panel="detail">Friend</button>
+            <button class="friend-tab" type="button" data-panel="plaza">Plaza</button>
+          </div>
+
+          <div class="friend-panel active" data-panel="pair">
+            <div class="pair-card">
+              <div>
+                <span class="mini-label">Invite code</span>
+                <strong>PIBO-4729</strong>
+              </div>
+              <button type="button">Copy</button>
+            </div>
+            <div class="dual-pets">
+              <div>
+                <img class="mini-pet" src="assets/sprites/blob_run/frame_01.png" alt="Your Pibo pet">
+                <span>You</span>
+                <strong>BEAN</strong>
+              </div>
+              <div>
+                <img class="mini-pet" src="assets/sprites/blob_sleep/frame_02.png" alt="Friend's Pibo pet">
+                <span>Waiting</span>
+                <strong>Friend pet</strong>
+              </div>
+            </div>
+            <div class="invite-actions">
+              <button type="button">Share invite</button>
+              <button type="button">Scan code</button>
+            </div>
+          </div>
+
+          <div class="friend-panel" data-panel="detail">
+            <div class="friend-head">
+              <img class="avatar-pet" src="assets/sprites/blob_run/frame_04.png" alt="Mika's pet">
+              <div>
+                <span class="mini-label">Mika's pet</span>
+                <h3>NOCT is running hot</h3>
+                <p>D12 · vitality 91 · mood 78</p>
+              </div>
+            </div>
+            <div class="friend-actions">
+              <button type="button">Send cheer</button>
+              <button type="button">Walk together</button>
+              <button type="button">View story</button>
+            </div>
+            <div class="activity-list">
+              <div><span>12:20</span><p>Auto-completed a 10 min walk.</p></div>
+              <div><span>08:40</span><p>Slept 7h 32m, energy recovered.</p></div>
+              <div><span>Yesterday</span><p>You sent a cheer after their workout.</p></div>
+            </div>
+          </div>
+
+          <div class="friend-panel" data-panel="plaza">
+            <div class="plaza-grid">
+              <article>
+                <span class="rank">#1</span>
+                <img class="mini-pet" src="assets/sprites/blob_run/frame_06.png" alt="Top ranked pet">
+                <strong>PUFF</strong>
+                <p>7-day balance streak</p>
+              </article>
+              <article>
+                <span class="rank">#2</span>
+                <img class="mini-pet" src="assets/sprites/egg_hatch/frame_08.png" alt="Hatching pet">
+                <strong>EGG</strong>
+                <p>Hatching from a share card</p>
+              </article>
+              <article>
+                <span class="rank">#3</span>
+                <img class="mini-pet" src="assets/sprites/blob_sleep/frame_04.png" alt="Resting pet">
+                <strong>SLIM</strong>
+                <p>Best recovery score today</p>
+              </article>
+            </div>
+            <div class="feed-card">
+              <strong>Community moment</strong>
+              <p>24 paired pets finished an evening walk within the last hour.</p>
+            </div>
+          </div>
         </div>
       </section>
 
